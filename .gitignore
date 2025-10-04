@@ -1,0 +1,14 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+
+# Logs
+*.log
+
+# Archives
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
